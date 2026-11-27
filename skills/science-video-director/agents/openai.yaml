@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频编导与制作"
+  short_description: "定主持人和调性，发散构思后出导演阐述和样片（可两版），确认后用品牌包做全片、看片自查、导出；发布后复盘，拆解喜欢的视频"
+  default_prompt: "使用 $science-video-director 制作这一期视频。材料在……（稿件 / SRT / 配音 / design.md / 素材）。先问我本期的主持人、调性和素材路线，写一页导演阐述并做一段 15–20 秒样片给我看，我确认方向后再做全片。"

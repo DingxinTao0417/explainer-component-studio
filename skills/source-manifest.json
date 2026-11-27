@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "source": "author-maintained local skills",
+  "snapshot_date": "2026-10-19",
+  "adaptation": "Repository distribution: portable runtime paths (scripts/runtime_paths.py), placeholder paths in guides, deprecated placeholder files omitted. Installed source skills are unchanged. Channel-specific content in the author's style-profile.md, visual-grammar.md and voice.md (one channel's fixed tone, voices and local tools) is not published; those files carry only the general edits.",
+  "files": [
+    {
+      "path": "h3-science-video/SKILL.md",
+      "source_sha256": "d74f0a13f75c55b056016b25bc1829adf40ac5b81d1201173b1885a873322f55"
+    },
+    {
+      "path": "h3-science-video/agents/openai.yaml",
+      "source_sha256": "2408ce187ee9b76ba95cb41a4a4e741c7f63e7467e1ea2d4cedb23dff8c72663"
+    },
+    {
+      "path": "h3-science-video/references/prompt-and-quality.md",
+      "source_sha256": "3dd0fb2b1193354ffd6a076dfa8e09eede761fda35ef548d4e2a016dfb6c948e"
+    },
+    {
+      "path": "science-video-director/SKILL.md",
+      "source_sha256": "89a9838540167f43fdfe17733bea7c6d7edf67d76081f235e124185dc7697db9"
+    },
+    {
+      "path": "science-video-director/agents/openai.yaml",
+      "source_sha256": "cda2b4a64d203cea001ecb861526e5b163430d24f95fe3ae023a06759234a77d"
+    },
+    {
+      "path": "science-video-director/guide/assets.md",
+      "source_sha256": "5b11d3d5b59b8fec01414a5a17bf8e5426fe192f3396ee690b7f1a720cd32540"
+    },
+    {
+      "path": "science-video-director/guide/components.md",
+      "source_sha256": "c136b2607e64af87871fbb294eedd5a00bb5fcc4632b398d7cf5f0a383d6bb1b"
+    },
+    {
+      "path": "science-video-director/guide/ideation.md",
+      "source_sha256": "fa95249d4538512e726d310abb3c7f161d2ca51b5143692ebf546a544bcce142"
+    },
+    {
+      "path": "science-video-director/guide/motion-vocabulary.md",
+      "source_sha256": "6e2ecece1429ed15a6757b412fb8e782f7a48231562291ba0f298f7da5c44a3a"
+    },
+    {
+      "path": "science-video-director/guide/production.md",
+      "source_sha256": "7beb9a1a12d3b1ef7309cdbf30c47334745f40f40f155b83e318945df43b514a"
+    },
+    {
+      "path": "science-video-director/guide/retro.md",
+      "source_sha256": "b87eeeb861aa22c71a4ee548b4c75c45b975358ae485c8998606498a5fc57347"
+    },
+    {
+      "path": "science-video-director/guide/style-profile.md",
+      "source_sha256": "5048a5b6beef52d21f3327698d53853cccde73319f8a107397adae18afa4b6e4"
+    },
+    {
+      "path": "science-video-director/guide/visual-grammar.md",
+      "source_sha256": "e2e1c7d5f5ed41a2b2556c44c24588acef05790c4886a8362942ac4d001c6fa6"
+    },
+    {
+      "path": "science-video-director/guide/voice.md",
+      "source_sha256": "0df94eff04e7c81723745155428069cfd70023bc74b15cfd9d68231e1083476f"
+    },
+    {
+      "path": "science-video-director/scripts/_media.py",
+      "source_sha256": "360d4e4a4f604ab0731ba6f566ab85a60624953155c30d7784b05af2fbe89210"
+    },
+    {
+      "path": "science-video-director/scripts/align.py",
+      "source_sha256": "aeb879a123ff3823b47962ca9fb53a49c72b947a0fe52e8ec73fe753738bd9ae"
+    },
+    {
+      "path": "science-video-director/scripts/audio.py",
+      "source_sha256": "e1299cf3a06cfe7dca939b94cc695d1108327e8c485e8b67f447e96151be6474"
+    },
+    {
+      "path": "science-video-director/scripts/dissect.py",
+      "source_sha256": "003d170f58a978e7ce85656b8c4fd9be54f685bc1288eea53c403ef5b882f7e3"
+    },
+    {
+      "path": "science-video-director/scripts/episode.py",
+      "source_sha256": "badd03e9056b5819cf81bc3d6d55b1eab6df349d02ae2a00c88787099716dcde"
+    },
+    {
+      "path": "science-video-director/scripts/frames.py",
+      "source_sha256": "53a7a76c1aaec3462c5a2b7c7ced02e67a0575d740d357882e85134069fe5481"
+    },
+    {
+      "path": "science-video-director/scripts/motion_variation.py",
+      "source_sha256": "44a25a618430244fc32ff60645bcea198974bf78c833f24609f0936ce774dd7b"
+    },
+    {
+      "path": "science-video-director/scripts/pageshot.mjs",
+      "source_sha256": "0dd5ae7026fa632d331fe8435ec92de27ea15daf63315823085397381b2096c1"
+    },
+    {
+      "path": "science-video-director/scripts/pexels.ps1",
+      "source_sha256": "86d94b5deabff7ece3559f6ebf61e38d5e68e7cb1e65e4444dfa56230a447665"
+    },
+    {
+      "path": "science-video-director/scripts/qwen_voiceover.py",
+      "source_sha256": "6628aca737d9dc85c12a1599251dce4d4be175e78e820555a108dc9372956efe"
+    },
+    {
+      "path": "science-video-director/scripts/retention.py",
+      "source_sha256": "c166034880097ae8f7019fbe86794ff2feb3da20bbf948c6a93453361a74948f"
+    },
+    {
+      "path": "science-video-director/scripts/semantics/intents.json",
+      "source_sha256": "e1e97800c75ed46f9cf37f547ab62ac13998318ab52aa8c794700da5d193773b"
+    },
+    {
+      "path": "science-video-director/scripts/shot_semantics.py",
+      "source_sha256": "a4de33470960f2f3ad7112536535888e4ee83353e0e5732cd59f5f191b1c2833"
+    },
+    {
+      "path": "science-video-director/scripts/voices.py",
+      "source_sha256": "516549c887d3eb0345cf0d60db20d6929ec51cc0378b23f941a3ccc4256b0a6e"
+    },
+    {
+      "path": "science-video-director/templates/brief-template.md",
+      "source_sha256": "2b8cb151fe0be12b4133d550b6cb5641612745d17c32a38381928d0706a08be0"
+    },
+    {
+      "path": "science-video-director/templates/explore-agent.md",
+      "source_sha256": "075055b7db59f06102dab8e1f96ebddf9752e97fb6b6d20182553927bfda2205"
+    },
+    {
+      "path": "science-video-director/templates/page-tour.md",
+      "source_sha256": "da9ecbac13832395229257f3c0d06fce11c9458c8181dcdf44cb1bd9fbbd9a55"
+    },
+    {
+      "path": "science-video-director/templates/retro-template.md",
+      "source_sha256": "4becaa78d16233dc4813e3095ea761695a5f223f01149d1822d4ffeb605417bf"
+    },
+    {
+      "path": "science-video-director/templates/review-agent.md",
+      "source_sha256": "fb877fa3b980a1281bcb17c6b02b2d7ce93362b8daebeb22306603112daf273d"
+    },
+    {
+      "path": "science-video-preproduction/SKILL.md",
+      "source_sha256": "91c6d050eaed5fdb4e3f1219b18fff0cf321894aabf460c4913618847efcdb9d"
+    },
+    {
+      "path": "science-video-preproduction/agents/openai.yaml",
+      "source_sha256": "af277e53a4c6885232bc5796aefe1966cd26efa5810aa1e664112383760b6dec"
+    },
+    {
+      "path": "science-video-preproduction/guide/explainer-methods.md",
+      "source_sha256": "2d9e7141e083f165d02b6602ab3545869b0a7c013168db62977d53eb71ed4baf"
+    },
+    {
+      "path": "science-video-preproduction/guide/shot-planning.md",
+      "source_sha256": "8daa761fd0e2cc380143e1016b16c6b0fc41f638f6eb628bc3727b5a714db9c3"
+    },
+    {
+      "path": "science-video-preproduction/guide/writing.md",
+      "source_sha256": "b98487bced0ed3dfcaec6e9d3a1d262daa27af09bedddc439e7a8cd071ff2af9"
+    }
+  ]
+}
